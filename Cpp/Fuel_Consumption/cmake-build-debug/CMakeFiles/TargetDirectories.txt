@@ -1,0 +1,3 @@
+C:/Users/amitg/CLionProjects/Fuel_Consumption/cmake-build-debug/CMakeFiles/Fuel_Consumption.dir
+C:/Users/amitg/CLionProjects/Fuel_Consumption/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/amitg/CLionProjects/Fuel_Consumption/cmake-build-debug/CMakeFiles/rebuild_cache.dir

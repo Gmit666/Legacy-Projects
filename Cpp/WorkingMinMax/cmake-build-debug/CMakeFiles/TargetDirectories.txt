@@ -1,0 +1,3 @@
+C:/Users/amitg/CLionProjects/WorkingMinMax/cmake-build-debug/CMakeFiles/WorkingMinMax.dir
+C:/Users/amitg/CLionProjects/WorkingMinMax/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/amitg/CLionProjects/WorkingMinMax/cmake-build-debug/CMakeFiles/rebuild_cache.dir
