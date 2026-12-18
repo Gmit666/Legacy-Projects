@@ -1,5 +1,4 @@
 package game.Driver;
-//Author: <Amit Garala 207946286>
 
 import game.engine.Controller;
 import game.engine.GameWorld;
